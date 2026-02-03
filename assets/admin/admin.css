@@ -1,0 +1,92 @@
+/* Simple Recipes – Admin Styles */
+
+/* ---- Ingredients table ---- */
+.sr-ingredients-table {
+    border-collapse: collapse;
+}
+
+.sr-ingredients-table th {
+    text-align: left;
+    padding: 6px 8px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #555;
+}
+
+.sr-ingredients-table td {
+    padding: 4px 8px;
+    vertical-align: middle;
+}
+
+.sr-col-sort {
+    width: 30px;
+    text-align: center;
+    cursor: move;
+}
+
+.sr-drag-handle {
+    color: #b4b9be;
+    cursor: move;
+}
+
+.sr-col-qty {
+    width: 80px;
+}
+
+.sr-col-unit {
+    width: 100px;
+}
+
+.sr-col-remove {
+    width: 36px;
+    text-align: center;
+}
+
+.sr-input-qty {
+    width: 100%;
+}
+
+.sr-input-unit {
+    width: 100%;
+}
+
+.sr-input-item {
+    width: 100%;
+}
+
+.sr-remove-ingredient {
+    color: #a00 !important;
+    font-weight: bold;
+    border: none !important;
+    background: none !important;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 2px 6px !important;
+}
+
+.sr-remove-ingredient:hover {
+    color: #dc3232 !important;
+}
+
+.sr-ingredient-row.ui-sortable-helper {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.sr-ingredient-row.ui-sortable-placeholder {
+    visibility: visible !important;
+    background: #f0f6fc;
+    border: 1px dashed #3582c4;
+}
+
+/* ---- Times ---- */
+.sr-time-input {
+    width: 80px;
+}
+
+#sr-total-time {
+    font-size: 16px;
+    font-weight: 600;
+}

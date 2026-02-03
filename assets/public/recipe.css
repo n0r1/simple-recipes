@@ -1,0 +1,136 @@
+/* Simple Recipes – Frontend Styles */
+
+.sr-recipe {
+    max-width: 720px;
+    margin: 0 auto;
+    font-family: inherit;
+    line-height: 1.7;
+}
+
+/* ---- Time / Yield bar ---- */
+.sr-time-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px;
+    background: #e2e2e2;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.sr-time-item {
+    flex: 1 1 0;
+    min-width: 100px;
+    background: #f9f9f9;
+    text-align: center;
+    padding: 0.75rem 0.5rem;
+}
+
+.sr-time-item.sr-time-total {
+    background: #f0f0f0;
+    font-weight: 600;
+}
+
+.sr-time-label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #666;
+    margin-bottom: 0.15rem;
+}
+
+.sr-time-value {
+    display: block;
+    font-size: 1.1rem;
+}
+
+/* ---- Section titles ---- */
+.sr-section {
+    margin-bottom: 2rem;
+}
+
+.sr-section-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 2px solid #e2e2e2;
+}
+
+/* ---- Ingredients ---- */
+.sr-ingredients-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sr-ingredient {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sr-ingredient:last-child {
+    border-bottom: none;
+}
+
+.sr-ing-qty {
+    font-weight: 600;
+}
+
+.sr-ing-unit {
+    color: #555;
+}
+
+/* ---- Method ---- */
+.sr-method-body ol,
+.sr-method-body ul {
+    padding-left: 1.5rem;
+}
+
+.sr-method-body li {
+    margin-bottom: 0.75rem;
+}
+
+/* ---- Notes ---- */
+.sr-notes {
+    background: #fffbe6;
+    border-left: 4px solid #f0c36d;
+    padding: 1rem 1.25rem;
+    border-radius: 0 6px 6px 0;
+}
+
+.sr-notes .sr-section-title {
+    border-bottom: none;
+    margin-bottom: 0.4rem;
+    padding-bottom: 0;
+}
+
+/* ---- Tags ---- */
+.sr-tags {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.sr-tags-label {
+    font-weight: 600;
+}
+
+.sr-tags a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.sr-tags a:hover {
+    color: #000;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 480px) {
+    .sr-time-bar {
+        flex-direction: column;
+    }
+
+    .sr-time-item {
+        min-width: auto;
+    }
+}
